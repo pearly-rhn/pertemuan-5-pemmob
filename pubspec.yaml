@@ -1,0 +1,15 @@
+name: praktikum_api
+description: Praktikum REST API Flutter - User & Admin (NIM 20240801371, N=371)
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
